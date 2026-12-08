@@ -15,7 +15,7 @@ on:
 
 jobs:
   testsuite:
-    runs-on: arc-vm-nvmetcli-cph
+    runs-on: arc-vm-linux-nvme
     timeout-minutes: 1200
 
     strategy:
