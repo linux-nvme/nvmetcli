@@ -22,9 +22,9 @@ jobs:
       fail-fast: false
       matrix:
         container:
-          - ghcr.io/linux-nvme/nvmetcli-debian-containerdisk:latest
-          - ghcr.io/linux-nvme/nvmetcli-fedora-containerdisk:latest
-          - ghcr.io/linux-nvme/nvmetcli-tumbleweed-containerdisk:latest
+          - ghcr.io/linux-nvme/containers/nvmetcli-debian-containerdisk:next
+          - ghcr.io/linux-nvme/containers/nvmetcli-fedora-containerdisk:next
+          - ghcr.io/linux-nvme/containers/nvmetcli-tumbleweed-containerdisk:next
 
     name: >
       testsuite (${{ matrix.container }})
