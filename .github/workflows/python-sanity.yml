@@ -22,9 +22,9 @@ jobs:
       fail-fast: false
       matrix:
         container:
-          - ghcr.io/linux-nvme/nvmetcli-debian:latest
-          - ghcr.io/linux-nvme/nvmetcli-fedora:latest
-          - ghcr.io/linux-nvme/nvmetcli-tumbleweed:latest
+          - ghcr.io/linux-nvme/containers/nvmetcli-debian:latest
+          - ghcr.io/linux-nvme/containers/nvmetcli-fedora:latest
+          - ghcr.io/linux-nvme/containers/nvmetcli-tumbleweed:latest
 
     container:
       image: ${{ matrix.container }}
